@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /img/_gen/
+
+Sitemap: https://reactionsburgers.com/sitemap.xml
